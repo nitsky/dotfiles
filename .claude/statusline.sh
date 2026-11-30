@@ -67,11 +67,11 @@ if [ -n "$remaining" ]; then
   used=$((100 - ${remaining%.*}))
   parts+=("context $(pct_color "$used")${remaining%.*}% left${reset}")
 fi
-if [ -n "$week" ]; then
-  parts+=("weekly $(pct_color "$week")$((100 - ${week%.*}))% left${reset}${dim} $(reset_in "$week_at")${reset}")
-fi
 if [ -n "$five" ]; then
   parts+=("5h $(pct_color "$five")$((100 - ${five%.*}))% left${reset}${dim} $(reset_in "$five_at")${reset}")
+fi
+if [ -n "$week" ]; then
+  parts+=("weekly $(pct_color "$week")$((100 - ${week%.*}))% left${reset}${dim} $(reset_in "$week_at")${reset}")
 fi
 
 out=""

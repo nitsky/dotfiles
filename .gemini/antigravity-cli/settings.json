@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "command(gh)",
+      "command(git -C /home/nitsky/tangram2 push --force-with-lease origin remove-handoff-boots)",
+      "command(rm /home/nitsky/handoff-boot-end.md)"
+    ]
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "~/.gemini/antigravity-cli/statusline.sh"
+  },
+  "trustedWorkspaces": [
+    "/home/nitsky/tangram2",
+    "/home/nitsky/tangram"
+  ],
+  "toolPermission": "always-proceed"
+}

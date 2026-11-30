@@ -1,4 +1,5 @@
 {
+  "model": "opus",
   "statusLine": {
     "type": "command",
     "command": "~/.claude/statusline.sh",
@@ -8,6 +9,7 @@
   "enabledPlugins": {
     "rust-analyzer-lsp@claude-plugins-official": false
   },
+  "outputStyle": "Concise",
   "tui": "fullscreen",
   "voice": {
     "enabled": false,
@@ -16,6 +18,5 @@
   "theme": "dark",
   "remoteControlAtStartup": true,
   "agentPushNotifEnabled": true,
-  "voiceEnabled": false,
-  "outputStyle": "Concise"
+  "voiceEnabled": false
 }
