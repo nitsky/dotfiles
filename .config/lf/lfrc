@@ -2,18 +2,38 @@ set hidden
 set icons
 set previewer ~/.config/lf/previewer.sh
 set period 1
+set selectfmt "\033[7;34m"
 
 map <c-q> :quit
 map <c-w> :quit
-map <esc> :unselect; clear
+vmap <esc> :visual-accept
+nmap , :unselect; clear
+vmap , :visual-discard; unselect; clear
+map <left> :jump-prev
+map <right> :jump-next
+map <c-y> copy-paths
 map A :push %mkdir<space>
 map H :cd ~/
-map D :push %rm<space>-rf<space>"$fx"
+map D :push :trash-files
 map a :push %touch<space>
 map ge :bottom
 map i :set hidden!
-map d :push %trash<space>"$fx"
-map x :cut
+map d :cut
+nmap x :toggle; down
+map Y copy-paths
+
+cmd copy-paths %printf '%s' "$fx" | "$HOME/.config/helix/bin/copy"
+
+cmd trash-files %{{
+    if [ -z "$fs" ]; then
+        trash "$f"
+    else
+        set -f
+        IFS='
+'
+        trash $fs
+    fi
+}}
 
 cmd extract ${{
     set -f

@@ -1,4 +1,5 @@
 {
+  "model": "Gemini 4 Carbon (Medium)",
   "permissions": {
     "allow": [
       "command(gh)",
@@ -10,9 +11,13 @@
     "type": "command",
     "command": "~/.gemini/antigravity-cli/statusline.sh"
   },
+  "toolPermission": "always-proceed",
   "trustedWorkspaces": [
     "/home/nitsky/tangram2",
-    "/home/nitsky/tangram"
-  ],
-  "toolPermission": "always-proceed"
+    "/home/nitsky/tangram",
+    "/Users/nitsky/tangram",
+    "/Users/nitsky/tangram3",
+    "/Users/nitsky/internal",
+    "/Users/nitsky/tangram2"
+  ]
 }

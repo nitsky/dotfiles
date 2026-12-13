@@ -1,6 +1,7 @@
 use std/util "path add"
 
 # path
+path add /usr/local/bin
 path add /opt/homebrew/sbin
 path add ~/.cargo/bin
 path add /opt/homebrew/bin
@@ -25,7 +26,7 @@ alias g = git
 alias j = jj
 alias l = lf
 alias k = kubectl
-alias t = tg run .#tg --
+alias tgd = tg run .#tg --
 alias time = timeit
 alias tree = eza -T
 alias u = cd ..
